@@ -19,7 +19,11 @@
 </picture>
 
 <p dir="rtl" align="right">
-من محمدرضا هستم، سازندهٔ <strong>MalGuard</strong>. ابزارهای دفاعی برای بررسی فایل‌ها و مودهای بازی می‌سازم؛ با تمرکز بر شواهد روشن، حریم خصوصی و تصمیم‌گیری آگاهانه. هدفم ساده است: <strong>قبل از اعتماد، بررسی کن.</strong>
+من محمدرضا هستم، علاقه‌مند به فناوری و برنامه‌نویسی و سازنده و مدیر پروژهٔ <strong>MalGuard</strong>. همچنین دارای گواهی آموزشی از <strong>Code.org</strong> هستم. روی ابزارهای دفاعی و امنیت سایبری کار می‌کنم؛ با تمرکز بر شواهد روشن، حریم خصوصی و تصمیم‌گیری آگاهانه. هدفم ساده است: <strong>قبل از اعتماد، بررسی کن.</strong>
+</p>
+
+<p align="center">
+  <strong>Technology enthusiast</strong> · Creator &amp; project lead of <strong>MalGuard</strong> · <strong>Code.org</strong> certificate holder
 </p>
 
 ### Open-source contributors wanted 🔐
