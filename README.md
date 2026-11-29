@@ -36,6 +36,10 @@ MalGuard welcomes small, reviewable contributions to **defensive gaming security
 
 > Please use harmless synthetic test inputs only. Do not upload or execute malware. Vulnerabilities should be [reported privately](https://github.com/MalGuard/malguard-core/security/policy). Contributions are reviewed; no security certification or signing approval is implied.
 
+## Current GTA Guard Windows release
+
+**GTA Guard 1.3.2 · Windows x64 · Engine 1.2.2.** The official website release manifest records build `MG-1.3.2-WIN64-c9a9d39f2395`. Use the [official download page](https://malguard.site/download.html) for current availability, installer and verification instructions, and the [release manifest](https://malguard.site/release/gta-guard-windows.json) for published release metadata. Older GitHub release assets are historical previews, not the current GTA Guard Windows installer. MalGuard Core source/package and other product versions are separately versioned.
+
 ### Selected work
 
 <p align="center">
